@@ -1,5 +1,6 @@
 
-import './App.css'
+
+import { Button } from "@/components/ui/button"
 
 function App() {
   
@@ -7,6 +8,7 @@ function App() {
   return (
     <>
       <h1>welcome to the elib dashboard</h1>
+      <Button>hello</Button>
     </>
   )
 }
