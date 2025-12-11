@@ -62,7 +62,7 @@ const RegisteredPage = () => {
                       Sign up with Google
                     </Button>
                     <FieldDescription className="text-center text-xs">
-                      Already have an account? <Link className="underline" to={'/login'}>Sign in</Link>
+                      Already have an account? <Link className="underline" to={'/dashboard/auth/login'}>Sign in</Link>
                     </FieldDescription>
                   </Field>
                 </FieldGroup>

@@ -5,15 +5,15 @@ import RegisteredPage from "./pages/RegisteredPage";
 
 const router = createBrowserRouter([
   {
-    path: '/',
+    path: '/dashboard',
     element: <HomePage />
   },
   {
-    path: '/login',
+    path: 'dashboard/auth/login',
     element:<LoginPage />,
   },
   {
-    path:'/register',
+    path:'dashboard/auth/register',
     element:<RegisteredPage/>,
   }
 ]);

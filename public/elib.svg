@@ -1,0 +1,17 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">E-LIB Icon Logo</title>
+  <desc id="desc">Minimalist icon logo for E-LIB with stylized book and integrated E.</desc>
+
+  <!-- Book outline -->
+  <rect x="12" y="8" width="40" height="48" rx="4" ry="4" fill="none" stroke="#111111" stroke-width="3" />
+
+  <!-- Book spine -->
+  <line x1="20" y1="8" x2="20" y2="56" stroke="#111111" stroke-width="2" />
+
+  <!-- Letter E inside book -->
+  <g transform="translate(26,20)">
+    <rect x="0" y="0" width="12" height="2.5" fill="#111111" />
+    <rect x="0" y="5" width="10" height="2.5" fill="#111111" />
+    <rect x="0" y="10" width="12" height="2.5" fill="#111111" />
+  </g>
+</svg>
